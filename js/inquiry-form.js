@@ -1,5 +1,5 @@
-// Homepage inquiry forms (the main contact form, the builder inquiry form,
-// and the designer waitlist form).
+// Homepage inquiry forms (the main contact form, the partner application form
+// for contractors and real estate agents, and the designer waitlist form).
 // Each sends to the Supabase edge function named rapid-responder, which saves it
 // to the inquiries table and emails a copy to Ena.
 
@@ -28,10 +28,16 @@
     form.addEventListener('submit', function(e) {
       e.preventDefault();
 
-      // The builder and designer forms collect a company name; keep it with the message
+      // Extra fields (company, phone, partner details) are marked with data-label.
+      // The edge function stores only name, email, type, timeline and message,
+      // so these are written at the top of the message.
       var message = value(form, 'message');
-      var company = value(form, 'company').trim();
-      if (company) message = 'Company: ' + company + (message ? '\n\n' + message : '');
+      var extras = [];
+      Array.prototype.forEach.call(form.querySelectorAll('[data-label]'), function(field) {
+        var v = (field.value || '').trim();
+        if (v) extras.push(field.getAttribute('data-label') + ': ' + v);
+      });
+      if (extras.length) message = extras.join('\n') + (message ? '\n\n' + message : '');
 
       var data = {
         name: value(form, 'name'),

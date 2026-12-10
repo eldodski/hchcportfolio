@@ -33,9 +33,8 @@ const HCHCRouteGuard = (function () {
     '/signup/homeowner', '/signup/designer', '/signup/builder',
     '/plans', '/plans.html',
     '/social', '/social/',
-    '/PORTFOLIO_B2B.html',
     '/privacy', '/privacy.html',
-    '/legal/terms-of-service', '/legal/subscription-terms', '/legal/privacy-policy',
+    '/legal/terms-of-service', '/legal/privacy-policy',
   ];
 
   function isPublicRoute(path) {

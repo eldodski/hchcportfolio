@@ -1,46 +1,206 @@
 {
   "rewrites": [
-    { "source": "/dashboard", "destination": "/dashboard/index.html" },
-    { "source": "/dashboard/", "destination": "/dashboard/index.html" },
-    { "source": "/social", "destination": "/social/index.html" },
-    { "source": "/social/", "destination": "/social/index.html" },
-    { "source": "/dashboard/homeowner", "destination": "/dashboard/homeowner/index.html" },
-    { "source": "/dashboard/homeowner/", "destination": "/dashboard/homeowner/index.html" },
-    { "source": "/dashboard/social-queue", "destination": "/dashboard/social-queue.html" },
-    { "source": "/dashboard/social-queue/", "destination": "/dashboard/social-queue.html" },
-    { "source": "/privacy", "destination": "/privacy.html" },
-    { "source": "/privacy/", "destination": "/privacy.html" },
-    { "source": "/hill-country-home-concepts-privacy", "destination": "/privacy.html" },
-    { "source": "/hill-country-home-concepts-privacy/", "destination": "/privacy.html" },
-    { "source": "/login", "destination": "/login.html" },
-    { "source": "/login/", "destination": "/login.html" },
-    { "source": "/signup", "destination": "/signup/index.html" },
-    { "source": "/signup/homeowner", "destination": "/signup/homeowner.html" },
-    { "source": "/signup/designer", "destination": "/signup/designer.html" },
-    { "source": "/signup/builder", "destination": "/signup/builder.html" },
-    { "source": "/admin", "destination": "/admin/index.html" },
-    { "source": "/admin/", "destination": "/admin/index.html" },
-    { "source": "/admin/user-approvals", "destination": "/admin/user-approvals.html" },
-    { "source": "/admin/user-approvals/", "destination": "/admin/user-approvals.html" },
-    { "source": "/admin/clients", "destination": "/admin/clients.html" },
-    { "source": "/admin/clients/", "destination": "/admin/clients.html" },
-    { "source": "/admin/user-management", "destination": "/admin/user-management.html" },
-    { "source": "/admin/user-management/", "destination": "/admin/user-management.html" },
-    { "source": "/account/pending", "destination": "/account/pending.html" },
-    { "source": "/account/pending/", "destination": "/account/pending.html" },
-    { "source": "/account/settings", "destination": "/account/settings.html" },
-    { "source": "/account/settings/", "destination": "/account/settings.html" },
-    { "source": "/legal/terms-of-service", "destination": "/legal/terms-of-service.html" },
-    { "source": "/legal/terms-of-service/", "destination": "/legal/terms-of-service.html" },
-    { "source": "/legal/subscription-terms", "destination": "/legal/subscription-terms.html" },
-    { "source": "/legal/subscription-terms/", "destination": "/legal/subscription-terms.html" },
-    { "source": "/legal/privacy-policy", "destination": "/legal/privacy-policy.html" },
-    { "source": "/legal/privacy-policy/", "destination": "/legal/privacy-policy.html" }
+    {
+      "source": "/dashboard",
+      "destination": "/dashboard/index.html"
+    },
+    {
+      "source": "/dashboard/",
+      "destination": "/dashboard/index.html"
+    },
+    {
+      "source": "/social",
+      "destination": "/social/index.html"
+    },
+    {
+      "source": "/social/",
+      "destination": "/social/index.html"
+    },
+    {
+      "source": "/dashboard/homeowner",
+      "destination": "/dashboard/homeowner/index.html"
+    },
+    {
+      "source": "/dashboard/homeowner/",
+      "destination": "/dashboard/homeowner/index.html"
+    },
+    {
+      "source": "/dashboard/social-queue",
+      "destination": "/dashboard/social-queue.html"
+    },
+    {
+      "source": "/dashboard/social-queue/",
+      "destination": "/dashboard/social-queue.html"
+    },
+    {
+      "source": "/login",
+      "destination": "/login.html"
+    },
+    {
+      "source": "/login/",
+      "destination": "/login.html"
+    },
+    {
+      "source": "/signup",
+      "destination": "/signup/index.html"
+    },
+    {
+      "source": "/signup/homeowner",
+      "destination": "/signup/homeowner.html"
+    },
+    {
+      "source": "/signup/designer",
+      "destination": "/signup/designer.html"
+    },
+    {
+      "source": "/signup/builder",
+      "destination": "/signup/builder.html"
+    },
+    {
+      "source": "/admin",
+      "destination": "/admin/index.html"
+    },
+    {
+      "source": "/admin/",
+      "destination": "/admin/index.html"
+    },
+    {
+      "source": "/admin/user-approvals",
+      "destination": "/admin/user-approvals.html"
+    },
+    {
+      "source": "/admin/user-approvals/",
+      "destination": "/admin/user-approvals.html"
+    },
+    {
+      "source": "/admin/clients",
+      "destination": "/admin/clients.html"
+    },
+    {
+      "source": "/admin/clients/",
+      "destination": "/admin/clients.html"
+    },
+    {
+      "source": "/admin/user-management",
+      "destination": "/admin/user-management.html"
+    },
+    {
+      "source": "/admin/user-management/",
+      "destination": "/admin/user-management.html"
+    },
+    {
+      "source": "/account/pending",
+      "destination": "/account/pending.html"
+    },
+    {
+      "source": "/account/pending/",
+      "destination": "/account/pending.html"
+    },
+    {
+      "source": "/account/settings",
+      "destination": "/account/settings.html"
+    },
+    {
+      "source": "/account/settings/",
+      "destination": "/account/settings.html"
+    },
+    {
+      "source": "/legal/terms-of-service",
+      "destination": "/legal/terms-of-service.html"
+    },
+    {
+      "source": "/legal/terms-of-service/",
+      "destination": "/legal/terms-of-service.html"
+    },
+    {
+      "source": "/legal/privacy-policy",
+      "destination": "/legal/privacy-policy.html"
+    },
+    {
+      "source": "/legal/privacy-policy/",
+      "destination": "/legal/privacy-policy.html"
+    },
+    {
+      "source": "/ai-rendering-help",
+      "destination": "/ai-rendering-help.html"
+    },
+    {
+      "source": "/ai-rendering-help/",
+      "destination": "/ai-rendering-help.html"
+    },
+    {
+      "source": "/faq",
+      "destination": "/faq.html"
+    },
+    {
+      "source": "/faq/",
+      "destination": "/faq.html"
+    },
+    {
+      "source": "/service-areas",
+      "destination": "/service-areas.html"
+    },
+    {
+      "source": "/service-areas/",
+      "destination": "/service-areas.html"
+    }
   ],
   "redirects": [
-    { "source": "/plans", "destination": "/#contact", "permanent": false },
-    { "source": "/plans/", "destination": "/#contact", "permanent": false },
-    { "source": "/plans.html", "destination": "/#contact", "permanent": false }
+    {
+      "source": "/plans",
+      "destination": "/#contact",
+      "permanent": false
+    },
+    {
+      "source": "/plans/",
+      "destination": "/#contact",
+      "permanent": false
+    },
+    {
+      "source": "/plans.html",
+      "destination": "/#contact",
+      "permanent": false
+    },
+    {
+      "source": "/privacy",
+      "destination": "/legal/privacy-policy",
+      "permanent": true
+    },
+    {
+      "source": "/privacy/",
+      "destination": "/legal/privacy-policy",
+      "permanent": true
+    },
+    {
+      "source": "/privacy.html",
+      "destination": "/legal/privacy-policy",
+      "permanent": true
+    },
+    {
+      "source": "/hill-country-home-concepts-privacy",
+      "destination": "/legal/privacy-policy",
+      "permanent": true
+    },
+    {
+      "source": "/hill-country-home-concepts-privacy/",
+      "destination": "/legal/privacy-policy",
+      "permanent": true
+    },
+    {
+      "source": "/legal/subscription-terms",
+      "destination": "/legal/terms-of-service",
+      "permanent": true
+    },
+    {
+      "source": "/legal/subscription-terms/",
+      "destination": "/legal/terms-of-service",
+      "permanent": true
+    },
+    {
+      "source": "/legal/subscription-terms.html",
+      "destination": "/legal/terms-of-service",
+      "permanent": true
+    }
   ],
   "functions": {
     "api/gemini.js": {
@@ -52,5 +212,133 @@
     "api/gemini-generate.js": {
       "maxDuration": 120
     }
-  }
+  },
+  "headers": [
+    {
+      "source": "/dashboard/(.*)",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex, nofollow"
+        }
+      ]
+    },
+    {
+      "source": "/dashboard",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex, nofollow"
+        }
+      ]
+    },
+    {
+      "source": "/admin/(.*)",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex, nofollow"
+        }
+      ]
+    },
+    {
+      "source": "/admin",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex, nofollow"
+        }
+      ]
+    },
+    {
+      "source": "/account/(.*)",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex, nofollow"
+        }
+      ]
+    },
+    {
+      "source": "/hc-finishing/(.*)",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex, nofollow"
+        }
+      ]
+    },
+    {
+      "source": "/signup/(.*)",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex, nofollow"
+        }
+      ]
+    },
+    {
+      "source": "/signup",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex, nofollow"
+        }
+      ]
+    },
+    {
+      "source": "/login",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex, nofollow"
+        }
+      ]
+    },
+    {
+      "source": "/login.html",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex, nofollow"
+        }
+      ]
+    },
+    {
+      "source": "/materials.html",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex, nofollow"
+        }
+      ]
+    },
+    {
+      "source": "/presentation-engine.html",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex, nofollow"
+        }
+      ]
+    },
+    {
+      "source": "/dashboard.html",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex, nofollow"
+        }
+      ]
+    },
+    {
+      "source": "/api/(.*)",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex, nofollow"
+        }
+      ]
+    }
+  ]
 }

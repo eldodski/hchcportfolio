@@ -521,7 +521,7 @@
     { name: 'Latest', href: '/#latest' },
     { name: 'Services', href: '/#services' },
     { name: 'Pricing', href: '/#pricing' },
-    { name: 'For Professionals', href: '/#audience' },
+    { name: 'Partners', href: '/#audience' },
     { name: 'About', href: '/#team' },
     { name: 'Contact', href: '/#contact' },
   ];

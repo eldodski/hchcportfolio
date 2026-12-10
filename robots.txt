@@ -1,0 +1,20 @@
+# Hill Country Home Concepts
+# Public pages are open to search engines and AI assistants
+# (Google, Bing, ChatGPT, Claude, Perplexity and others).
+# Signed-in areas (the client portal, admin and design tools) are off limits.
+# Note: these pages also require sign-in; this file only asks bots not to visit.
+
+User-agent: *
+Allow: /
+Disallow: /dashboard
+Disallow: /dashboard.html
+Disallow: /admin
+Disallow: /account
+Disallow: /login
+Disallow: /signup
+Disallow: /hc-finishing
+Disallow: /materials.html
+Disallow: /presentation-engine.html
+Disallow: /api/
+
+Sitemap: https://www.hillcountryhomeconcepts.com/sitemap.xml
