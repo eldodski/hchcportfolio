@@ -202,6 +202,12 @@
       "permanent": true
     }
   ],
+  "crons": [
+    {
+      "path": "/api/keepalive",
+      "schedule": "0 14 * * *"
+    }
+  ],
   "functions": {
     "api/gemini.js": {
       "maxDuration": 60
